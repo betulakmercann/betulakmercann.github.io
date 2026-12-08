@@ -28,6 +28,33 @@ const projects = [
       "Network traffic analysis conducted using Wireshark and Zeek to observe network communications and protocol behavior. Pre-captured PCAP files were used to examine and analyze different network traffic scenarios.",
     image: "/images/projects/proje-3.png",
     technologies: ["Wireshark", "Mitre Attack"],
+  },
+  {
+    number: "04",
+    category: "IOC ANALYSIS",
+    title: "Analysis with Wireshark",
+    description:
+        "In this project, I explored the use of **VirusTotal in IOC (Indicator of Compromise) analysis and threat intelligence processes**. I examined how potentially malicious activities can be investigated through file hashes (MD5, SHA-1, SHA-256), IP addresses, domains, and URLs. I analyzed antivirus engine detection results and explored concepts such as Detection Ratio, False Positives, and Community Score. I also evaluated file attributes, threat reputation, and analysis results provided by different security engines. The main objective of this project was to learn how to investigate suspicious indicators, identify potential threats, and effectively use VirusTotal in SOC operations.",
+    image: "/images/projects/virustotal.jpg",
+    technologies: ["IoC", "VirusTotal"],
+  },
+  {
+    number: "05",
+    category: "Blue Team SIEM",
+    title: "SPLUNK HOME LAB",
+    description:
+       "This project focuses on building a **Splunk-based home lab** to practice SIEM operations, log analysis, threat detection, and security monitoring. It simulates real-world SOC workflows by analyzing Windows logs, identifying suspicious activities, and mapping detections to the MITRE ATT&CK framework.",
+    image: "/images/projects/splunk.png",
+    technologies: ["Splunk", "Mitre Attack", "Sysmon", "Hayabusa"],
+  },
+  {
+    number: "06",
+    category: "Detection Engineering",
+    title: "Sigma Rule Development",
+    description:
+     "This project focuses on **Detection Engineering using Sigma and Splunk**. I converted Sigma rules into Splunk SPL queries using `sigma-cli`, tested detections with Windows Sysmon telemetry, and configured scheduled alerts in Splunk to identify suspicious process executions.",
+    image: "/images/projects/sigmarules.png",
+    technologies: ["Splunk", "Sigma"]
   }
 ];
 
