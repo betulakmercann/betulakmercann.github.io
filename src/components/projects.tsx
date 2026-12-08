@@ -34,7 +34,7 @@ const projects = [
     category: "IOC ANALYSIS",
     title: "Analysis with Wireshark",
     description:
-        "In this project, I explored the use of **VirusTotal in IOC (Indicator of Compromise) analysis and threat intelligence processes**. I examined how potentially malicious activities can be investigated through file hashes (MD5, SHA-1, SHA-256), IP addresses, domains, and URLs. I analyzed antivirus engine detection results and explored concepts such as Detection Ratio, False Positives, and Community Score. I also evaluated file attributes, threat reputation, and analysis results provided by different security engines. The main objective of this project was to learn how to investigate suspicious indicators, identify potential threats, and effectively use VirusTotal in SOC operations.",
+     "In this project, I explored VirusTotal for IOC analysis and threat intelligence by investigating file hashes, IP addresses, domains, and URLs. I analyzed detection results, threat reputation, and suspicious indicators to understand how VirusTotal supports threat investigation and SOC operations.",
     image: "/images/projects/virustotal.jpg",
     technologies: ["IoC", "VirusTotal"],
   },
