@@ -32,7 +32,7 @@ const projects = [
   {
     number: "04",
     category: "IOC ANALYSIS",
-    title: "Analysis with Wireshark",
+    title: "Analysis with VirusTotal",
     description:
      "In this project, I explored VirusTotal for IOC analysis and threat intelligence by investigating file hashes, IP addresses, domains, and URLs. I analyzed detection results, threat reputation, and suspicious indicators to understand how VirusTotal supports threat investigation and SOC operations.",
     image: "/images/projects/virustotal.jpg",
@@ -40,8 +40,8 @@ const projects = [
   },
   {
     number: "05",
-    category: "Blue Team SIEM",
-    title: "SPLUNK HOME LAB",
+    category: "BLUE TEAM / SIEM",
+    title: "SPLUNK Home Lab",
     description:
        "This project focuses on building a **Splunk-based home lab** to practice SIEM operations, log analysis, threat detection, and security monitoring. It simulates real-world SOC workflows by analyzing Windows logs, identifying suspicious activities, and mapping detections to the MITRE ATT&CK framework.",
     image: "/images/projects/splunk.png",
@@ -49,7 +49,7 @@ const projects = [
   },
   {
     number: "06",
-    category: "Detection Engineering",
+    category: "DETECTION ENGINEERING",
     title: "Sigma Rule Development",
     description:
      "This project focuses on **Detection Engineering using Sigma and Splunk**. I converted Sigma rules into Splunk SPL queries using `sigma-cli`, tested detections with Windows Sysmon telemetry, and configured scheduled alerts in Splunk to identify suspicious process executions.",
