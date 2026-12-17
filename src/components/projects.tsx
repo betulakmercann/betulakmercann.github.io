@@ -55,6 +55,15 @@ const projects = [
      "This project focuses on **Detection Engineering using Sigma and Splunk**. I converted Sigma rules into Splunk SPL queries using `sigma-cli`, tested detections with Windows Sysmon telemetry, and configured scheduled alerts in Splunk to identify suspicious process executions.",
     image: "/images/projects/sigmarules.png",
     technologies: ["Splunk", "Sigma"]
+  },
+  {
+    number: "07",
+    category: "Mitre Attack Learning Platform",
+    title: "MATRIX",
+    description:
+ "I believe that learning is always easier when it involves visual memory. For this reason, I developed the MATRIX platform to make learning the MITRE ATT&CK framework easier. It covers 15 categories, 227 main techniques, and 479 sub-techniques. When you click on a main technique, its sub-techniques appear in the detail panel on the right, alongside the description of the main technique itself. Initially, I pulled the data from English-language sources, but I wanted to make the content more concise and provide it in Turkish. To achieve this, I drafted descriptions for every main and sub-technique and compiled them into a file.",
+    image: "/images/projects/proje-7.jpeg",
+    technologies: ["Mitre Attack", "TypeScript", ]
   }
 ];
 
